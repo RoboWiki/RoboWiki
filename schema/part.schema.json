@@ -32,6 +32,7 @@
     "motor_driver",
     "remote_controller",
     "esc",
+    "motor_bldc",
     "imu",
     "lidar",
     "camera",
@@ -537,6 +538,130 @@
       "null"
      ],
      "description": "成品线束线规。"
+    },
+    "kv": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "KV 值（rpm/V）：空载转速随电压的比例，不是转速本身。"
+    },
+    "voltage_cells": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "支持的电芯串数范围，如 4-6S。"
+    },
+    "stator": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "定子槽极配置，如 18N24P。"
+    },
+    "od_mm": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "电机外径（mm）。"
+    },
+    "l_mm": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "电机长度（mm，不含轴与桨座）。"
+    },
+    "weight_g": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "电机重量（含出线，g）。"
+    },
+    "shaft_mm": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "输出轴直径（mm）。"
+    },
+    "r_phase_ohm": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "相间 / 相电阻（Ω）。"
+    },
+    "no_load_current_A": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "标称电压下的空载电流（A）。"
+    },
+    "max_current_A": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "厂商标注的最大电流（A），持续时间写在 notes。"
+    },
+    "power_w": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "最大持续功率（W）。"
+    },
+    "max_thrust_g": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "厂商标注测试条件下的单桨最大拉力（g）。"
+    },
+    "efficiency_g_per_w": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "拉力与输入功率之比（g/W），测试条件不同不可直接横比。"
+    },
+    "torque_Nm": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "minimum": 0,
+     "description": "最大扭矩（N·m）。"
+    },
+    "mount_holes": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "安装孔位，如 Φ16-4×M3。"
+    },
+    "wire": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "出线规格与长度，如 18AWG 250mm。"
     }
    }
   }

@@ -1211,6 +1211,16 @@
    "category": "camera",
    "model": "MVL-HF0828M-6MPE"
   },
+  "hobbywing-xrotor-22075sl-1980kv": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "XRotor 2207.5SL 1980KV"
+  },
+  "hobbywing-xrotor-3110-1150kv": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "XRotor 3110 1150KV"
+  },
   "hota-d6-pro": {
    "added": "2026-11-08",
    "category": "charger",
@@ -2415,6 +2425,21 @@
    "removed": true,
    "removed_at": "2026-11-11",
    "removed_reason": "用户要求删除 2K0300"
+  },
+  "mad-4012-ipe-v10-kv430": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "4012 IPE V1.0"
+  },
+  "mad-5010-ipe-v30-kv310": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "5010 IPE V3.0"
+  },
+  "mad-5012-ipe-v30-kv340": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "5012 IPE V3.0"
   },
   "magntek-mt6701": {
    "added": "2026-11-08",
@@ -3774,6 +3799,21 @@
    "category": "robot",
    "model": "ZEX-W"
   },
+  "sunnysky-x2212-kv980": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "X2212 KV980"
+  },
+  "sunnysky-x2814iii-kv1000": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "X2814-III KV1000"
+  },
+  "sunnysky-x4120iii-kv480": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "X4120-III KV480"
+  },
   "supplier:sup-01ac9086": {
    "added": "2026-10-31",
    "category": "supplier",
@@ -5038,6 +5078,16 @@
    "added": "2026-11-08",
    "category": "chip",
    "model": "TPS54560"
+  },
+  "tmotor-mn4006-kv380": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "Antigravity MN4006 KV380"
+  },
+  "tmotor-mn5008-kv170": {
+   "added": "2026-12-05",
+   "category": "motor_bldc",
+   "model": "Antigravity MN5008 KV170"
   },
   "toolkitrc-m6d": {
    "added": "2026-11-08",
