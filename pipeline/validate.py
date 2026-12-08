@@ -243,6 +243,10 @@ KNOWN_SPEC_KEYS = {
     # 遥控器 / CAN 模块
     "channels", "frequency_ghz", "control_range_m", "protocol", "battery",
     "can_speed_mbps", "isolation",
+    # 无刷电机（多旋翼 / 固定翼裸电机，无减速箱）
+    "kv", "voltage_cells", "stator", "shaft_mm", "no_load_current_A",
+    "max_current_A", "max_thrust_g", "efficiency_g_per_w", "torque_Nm",
+    "mount_holes", "wire",
     # 归档导入用到的字段（见 tools/normalize_archive.py 的 FIELD_MAP）
     "tau_stall_Nm", "tau_hold_Nm", "i_stall_A", "dims", "temp_range",
     "storage_temp_range", "meas_range", "accuracy", "response_time", "power_w",
@@ -294,6 +298,7 @@ UI_KEYS = {
     "imu": {"odr_hz", "image_url"},
     "module": {"can", "image_url"},
     "remote_controller": {"channels", "control_range_m", "image_url"},
+    "motor_bldc": {"kv", "voltage_cells", "max_thrust_g", "weight_g", "image_url"},
     "controller_low": {"image_url"},
     "motor_driver": {"image_url"},
     "chip": {"package", "image_url"},
@@ -351,6 +356,14 @@ PLAUSIBLE = {
     "frequency_ghz": (0.3, 6.0),
     "control_range_m": (1.0, 100000.0),
     "can_speed_mbps": (0.01, 20.0),
+    # 无刷电机
+    "kv": (10.0, 10000.0),
+    "shaft_mm": (0.5, 50.0),
+    "no_load_current_A": (0.001, 100.0),
+    "max_current_A": (0.1, 2000.0),
+    "max_thrust_g": (1.0, 100000.0),
+    "efficiency_g_per_w": (0.1, 100.0),
+    "torque_Nm": (0.001, 100.0),
     "weight_g": (0.1, 100000.0),  # 整机设备（3D 打印机 30 kg 级）常见，放到 100 kg
     # 设备库：激光与仪器
     "cut_area_mm": (1.0, 100000.0),

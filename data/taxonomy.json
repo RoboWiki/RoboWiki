@@ -93,6 +93,135 @@
    ]
   },
   {
+   "id": "motor_bldc",
+   "name": "无刷电机",
+   "hint": "多旋翼 / 固定翼裸电机，无减速箱",
+   "subtypes": {
+    "multirotor": "多旋翼",
+    "fixed_wing": "固定翼",
+    "fpv": "穿越机"
+   },
+   "keys": [
+    {
+     "k": "kv",
+     "label": "KV",
+     "unit": ""
+    },
+    {
+     "k": "voltage_cells",
+     "label": "支持电芯",
+     "unit": ""
+    },
+    {
+     "k": "stator",
+     "label": "定子槽极",
+     "unit": ""
+    },
+    {
+     "k": "od_mm",
+     "label": "外径",
+     "unit": " mm"
+    },
+    {
+     "k": "l_mm",
+     "label": "长度",
+     "unit": " mm"
+    },
+    {
+     "k": "weight_g",
+     "label": "重量",
+     "unit": " g"
+    },
+    {
+     "k": "shaft_mm",
+     "label": "轴径",
+     "unit": " mm"
+    },
+    {
+     "k": "r_phase_ohm",
+     "label": "相电阻",
+     "unit": " Ω"
+    },
+    {
+     "k": "no_load_current_A",
+     "label": "空载电流",
+     "unit": " A"
+    },
+    {
+     "k": "max_current_A",
+     "label": "最大电流",
+     "unit": " A"
+    },
+    {
+     "k": "power_w",
+     "label": "最大持续功率",
+     "unit": " W"
+    },
+    {
+     "k": "max_thrust_g",
+     "label": "最大拉力",
+     "unit": " g"
+    },
+    {
+     "k": "efficiency_g_per_w",
+     "label": "力效",
+     "unit": " g/W"
+    },
+    {
+     "k": "torque_Nm",
+     "label": "最大扭矩",
+     "unit": " N·m"
+    },
+    {
+     "k": "mount_holes",
+     "label": "安装孔位",
+     "unit": ""
+    },
+    {
+     "k": "wire",
+     "label": "出线",
+     "unit": ""
+    },
+    {
+     "k": "ip",
+     "label": "防护等级",
+     "unit": ""
+    }
+   ],
+   "sorts": [
+    {
+     "k": "max_thrust_g",
+     "label": "最大拉力"
+    },
+    {
+     "k": "power_w",
+     "label": "最大持续功率"
+    },
+    {
+     "k": "kv",
+     "label": "KV"
+    },
+    {
+     "k": "weight_g",
+     "label": "重量"
+    },
+    {
+     "k": "price",
+     "label": "价格"
+    },
+    {
+     "k": "rating",
+     "label": "评分"
+    }
+   ],
+   "rating_dims": [
+    "value",
+    "build",
+    "docs",
+    "spec_trust"
+   ]
+  },
+  {
    "id": "servo",
    "name": "舵机",
    "hint": "串行总线 / PWM",
@@ -2410,6 +2539,22 @@
   "天地飞 WFly": {
    "slug": "wfly",
    "cn": "天地飞"
+  },
+  "MAD 迈得机电": {
+   "slug": "mad",
+   "cn": "迈得机电"
+  },
+  "T-Motor": {
+   "slug": "tmotor",
+   "cn": "T-Motor"
+  },
+  "好盈 Hobbywing": {
+   "slug": "hobbywing",
+   "cn": "好盈"
+  },
+  "朗宇 SunnySky": {
+   "slug": "sunnysky",
+   "cn": "朗宇"
   }
  }
 }

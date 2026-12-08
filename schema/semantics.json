@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "note": "参数口径规范的唯一事实源。静态站、FastAPI、MCP 都读这份；改口径就改这里，不要各写一份。",
  "field_semantics": {
   "tau_peak_Nm": {
@@ -246,6 +246,86 @@
    "higher_is_better": null,
    "meaning": "成品线束线规",
    "missing_means": "未公布"
+  },
+  "kv": {
+   "label": "KV",
+   "unit": "rpm/V",
+   "higher_is_better": null,
+   "meaning": "每伏电压对应的空载转速（rpm/V）；同系列里 KV 越高转速越高、可用桨越小，不是越大越好",
+   "missing_means": "未公布 KV，无法判断转速量级"
+  },
+  "voltage_cells": {
+   "label": "支持电芯",
+   "higher_is_better": null,
+   "meaning": "厂商标注的 LiPo 电芯串数范围（如 4-6S），决定与电调、电池的匹配",
+   "missing_means": "未公布适用范围，按母线电压另行核对"
+  },
+  "stator": {
+   "label": "定子槽极",
+   "higher_is_better": null,
+   "meaning": "定子槽数与转子磁极数，如 18N24P = 18 槽 24 极",
+   "missing_means": "未公布槽极配置"
+  },
+  "shaft_mm": {
+   "label": "轴径",
+   "unit": "mm",
+   "higher_is_better": null,
+   "meaning": "输出轴直径，决定桨夹 / 桨座的匹配",
+   "missing_means": "未公布轴径"
+  },
+  "no_load_current_A": {
+   "label": "空载电流",
+   "unit": "A",
+   "higher_is_better": null,
+   "meaning": "标称电压下的空载电流，反映铁损与摩擦水平；测试电压写在 notes",
+   "missing_means": "未公布空载电流"
+  },
+  "max_current_A": {
+   "label": "最大电流",
+   "unit": "A",
+   "higher_is_better": null,
+   "meaning": "厂商标注的最大电流，常带持续时间（如 180s），要配合 notes 与电调余量解读",
+   "missing_means": "未公布最大电流"
+  },
+  "power_w": {
+   "label": "功率",
+   "unit": "W",
+   "higher_is_better": null,
+   "meaning": "厂商口径的功率；无刷电机为最大持续功率，设备为额定 / 工作功率",
+   "missing_means": "未公布功率"
+  },
+  "max_thrust_g": {
+   "label": "最大拉力",
+   "unit": "g",
+   "higher_is_better": true,
+   "meaning": "厂商标注测试条件（电压、桨、油门）下的单桨最大拉力；跨厂商比较前先对齐测试条件",
+   "missing_means": "未公布拉力数据，不能按功率估算"
+  },
+  "efficiency_g_per_w": {
+   "label": "力效",
+   "unit": "g/W",
+   "higher_is_better": true,
+   "meaning": "拉力与输入功率之比（g/W），测试点不同（悬停 / 满载）不可直接横比",
+   "missing_means": "未公布力效"
+  },
+  "torque_Nm": {
+   "label": "最大扭矩",
+   "unit": "N·m",
+   "higher_is_better": null,
+   "meaning": "螺旋桨端最大扭矩，用于桨夹、反扭矩与结构校核",
+   "missing_means": "未公布扭矩"
+  },
+  "mount_holes": {
+   "label": "安装孔位",
+   "higher_is_better": null,
+   "meaning": "端面安装孔分布，如 Φ16-4×M3",
+   "missing_means": "未公布安装孔位"
+  },
+  "wire": {
+   "label": "出线",
+   "higher_is_better": null,
+   "meaning": "引出线线规与长度",
+   "missing_means": "未公布出线规格"
   }
  },
  "red_lines": [
