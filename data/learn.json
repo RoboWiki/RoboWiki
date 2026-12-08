@@ -1,6 +1,6 @@
 {
  "note": "教程库只收经典教程与资料；routes 留给后续学习路线。",
- "updated_at": "2026-11-10",
+ "updated_at": "2026-12-08",
  "routes": [],
  "resources": [
   {
@@ -157,6 +157,69 @@
    "mirror": "site",
    "source_url": "https://roboparty.com",
    "web_path": "/learn/resource/rp1-whitepaper.html"
+  },
+  {
+   "id": "doc-ek-mech-training-2025",
+   "slug": "ek-mech-training-2025-pdf",
+   "type": "pdf",
+   "title": "EK 战队 25 赛季机械组培训计划",
+   "summary": "中南大学 EK 战队机械组的备赛培训大纲：从标准件、材料与加工工艺，到 SolidWorks/AutoCAD、运动与结构设计、工程图，含中期与结营考核。",
+   "topics": [
+    "竞赛与项目"
+   ],
+   "tags": [
+    "培训",
+    "备赛",
+    "机械组"
+   ],
+   "level": "入门",
+   "minutes": null,
+   "lang": "zh",
+   "source": "中南大学EK战队",
+   "authors": [],
+   "year": 2025,
+   "date": "2025-05",
+   "pages": 12,
+   "file_url": "/competitions/ek-mech-training-2025.pdf",
+   "cover_url": "/learn/covers/ek-mech-training-2025-pdf.webp",
+   "note_slug": null,
+   "license": "版权归原作者所有，本站仅做转载",
+   "mirror": "site",
+   "source_url": null,
+   "web_path": "/learn/resource/ek-mech-training-2025-pdf.html"
+  },
+  {
+   "id": "doc-ek-swerve-module",
+   "slug": "swerve-module-design-pdf",
+   "type": "pdf",
+   "title": "5065-2006 低成本大功率舵轮设计报告",
+   "summary": "用冗余 5065 电机直驱包胶轮，舵向把双列推力四点接触轴承内圈与 84 齿大齿轮合一、PLA 打印配 40Cr 滚珠；单舵轮 1.6kg、成本约 1200 元，从参数、轴承设计到加工装配的完整复盘。",
+   "topics": [
+    "机械结构"
+   ],
+   "tags": [
+    "舵轮",
+    "底盘",
+    "轻量化",
+    "设计报告"
+   ],
+   "level": "进阶",
+   "minutes": null,
+   "lang": "zh",
+   "source": "中南大学EK战队",
+   "authors": [
+    "赵思鼎"
+   ],
+   "year": 2026,
+   "date": "2026-06",
+   "pages": 15,
+   "file_url": "/docs/mechanical/swerve-module-design.pdf",
+   "cover_url": "/learn/covers/swerve-module-design-pdf.webp",
+   "note_slug": null,
+   "license": "版权归原作者所有，本站仅做转载",
+   "mirror": "site",
+   "source_url": null,
+   "web_path": "/learn/resource/swerve-module-design-pdf.html"
   },
   {
    "id": "link-lain-database",
